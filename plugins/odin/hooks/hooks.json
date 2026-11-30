@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/odin-hook.js\" @arodroz/odin@1.58.0"
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/odin-hook.js\" @arodroz/odin@1.59.0"
           }
         ]
       }
