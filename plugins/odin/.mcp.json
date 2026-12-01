@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@arodroz/odin@1.59.2",
+        "@arodroz/odin@1.60.0",
         "mcp"
       ]
     }
