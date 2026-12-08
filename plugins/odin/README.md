@@ -4,9 +4,10 @@ A one-install plugin that wires the **canonical NIPO ODIN engine** into Claude C
 and Codex. Installing it gives you, with no manual configuration:
 
 - **MCP tools** — `check` (ground-truth diagnostics), `symbols` (the structural map),
-  `review` (corpus audit), `explain` (command/function/operator reference), and
-  `explore` (synthetic respondents: unreached routing, endless loops), and `diff`
-  (structural change log between two versions) — plus
+  `review` (corpus audit), `explain` (command/function/operator reference),
+  `explore` (a routing exploration: unreached routing, endless loops), `simulate`
+  (simulated interviews weighted by a hint file: completes, screen-outs, answers per
+  question) and `diff` (structural change log between two versions) — plus
   the `odin://commands`, `odin://functions` and `odin://operators` reference resources.
 - The **`odin-review` skill** — corpus audit and intent-vs-spec reconciliation, both
   reasoning over the engine's structural map (never raw text).
@@ -55,7 +56,7 @@ slash commands and the auto-validate hook are Claude Code features.
 Confirm it loaded:
 
 - Ask *"List the odin MCP tools you have"* — you should get `check`, `symbols`,
-  `review`, `explain` and `explore`. The first start can take a few seconds while
+  `review`, `explain`, `explore`, `simulate` and `diff`. The first start can take a few seconds while
   `npx` downloads the engine.
 - In Claude Code, `/help` lists `/odin:audit`, `/odin:check`, `/odin:explain`,
   `/odin:explore`, and
